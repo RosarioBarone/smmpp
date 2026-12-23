@@ -12,5 +12,5 @@ preferred-citation:
     - family-names: Barone
       given-names: Rosario
   title: "Bayesian path augmentation for latent semi-Markov modulated Poisson processes"
-  journal: "Computational Statistics and Data Analysis"
+  journal:
   notes: "Under revision"
