@@ -2,6 +2,8 @@
 
 R code accompanying the paper
 
+> R. Barone, *Bayesian path augmentation for latent semi-Markov modulated Poisson processes*.
+
 The code implements the path-augmentation sampler of the paper. Its ingredients are:
 
 - a semi-Markov forward–filtering backward–sampling proposal on a sparse grid, with event-informed emissions;
@@ -92,7 +94,7 @@ Rscript make_tables.R results && Rscript make_tex.R && Rscript make_fig.R
 
 ## Application
 
-The price data were downloaded from LSEG Workspace and **cannot be redistributed** because of licensing restrictions.
+The data are the daily closing prices of the S&P 100 constituents from December 2021 to December 2024, downloaded from LSEG Workspace. They **cannot be redistributed** because of licensing restrictions. To reproduce the application, the prices must be downloaded from LSEG Workspace, which requires a subscription, and saved in the format described below.
 
 `application/make_data.R` expects a file `Volatility.xlsx` laid out as follows:
 
