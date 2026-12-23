@@ -1,0 +1,12 @@
+*.xlsx
+*.RData
+*.rda
+*.rds
+results/
+tables/
+figures/
+*.out
+*.Rout
+.Rhistory
+.Rproj.user/
+.DS_Store
