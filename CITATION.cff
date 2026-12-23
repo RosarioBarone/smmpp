@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Bayesian path augmentation for latent semi-Markov modulated Poisson processes: R code"
+authors:
+  - family-names: Barone
+    given-names: Rosario
+    affiliation: "Università Cattolica del Sacro Cuore"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Barone
+      given-names: Rosario
+  title: "Bayesian path augmentation for latent semi-Markov modulated Poisson processes"
+  journal: "Computational Statistics and Data Analysis"
+  notes: "Under revision"
